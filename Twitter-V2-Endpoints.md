@@ -1,0 +1,37 @@
+Please update the below as new endpoints are released.
+
+### Tweet Look Up
+- [X] Retrieve multiple Tweets with a list of IDs:  `/2/tweets`
+* Retrieve a single Tweet with an ID: `/2/tweets/:id`
+    * No reason to support this endpoint
+
+### Recent Search
+- [ ] Return Tweets from the last 7 days that match a search query: `/2/tweets/search/recent`
+
+### Timelines
+- [ ] Return most recent Tweets **composed by** a specified user ID: `/2/users/:id/tweets`
+- [ ] Returns most recent Tweets **mentioning** a specified user ID: `/2/users/:id/mentions`
+
+### Filtered Stream
+- [ ] Add or delete rules from your stream: `/2/tweets/search/stream/rules`
+- [ ] Retrieve your stream's rules: `/2/tweets/search/stream/rules`
+- [ ] Connect to the stream: `/2/tweets/search/stream`
+
+### Sampled Stream
+- [ ] Stream about 1% of all Tweets in real-time: `/2/tweets/sample/stream`
+
+### User Lookup
+- [X] Retrieve multiple users with IDs: `/2/users`
+* Retrieve a single user with an ID: `/2/users/:id`
+    * No reason to support this endpoint
+- [X] Retrieve multiple users with usernames: `/2/users/by`
+* Retrieve a single user with a usernames: `/2/users/by/username/:username`
+    * No reason to support this endpoint
+
+### Follows Lookup
+- [ ] Lookup **who a user is following** with their user ID: `/2/users/:id/following`
+- [ ] Lookup **the followers** of a user with their user ID: `/2/users/:id/followers`
+
+### Tweet Features
+* Hide Replies `/2/tweets/:id/hidden`
+    * Doesn't seem like we would need this, but I will include this to be comprehensive
