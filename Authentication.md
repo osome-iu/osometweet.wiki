@@ -7,14 +7,14 @@ OAuth 1a requires your user context Twitter keys/tokens (i.e. `api_key`, `api_ke
 You can create an `OAuth1a` object using the following code:
 
 ```python
-from osometweet import OAuth1a
+import osometweet
 
 api_key = "YOUR_TWITTER_API_KEY"
 api_key_secret = "YOUR_TWITTER_API_KEY_SECRET"
 access_token = "YOUR_TWITTER_ACCESS_TOKEN"
 access_token_secret = "YOUR_TWITTER_ACCESS_TOKEN_SECRET"
 
-oauth1a = OAuth1a(
+oauth1a = osometweet.OAuth1a(
 	api_key=api_key,
 	api_key_secret=api_key_secret,
 	access_token=access_token,
@@ -40,10 +40,10 @@ This is valuable because you can then leave your keys/tokens - which should alwa
 OAuth 2 only requires your bearer token. You can create an `OAuth2` object with the folliwng code:
 
 ```python
-from osometweet import OAuth2
+import osometweet
 
 bearer_token = "YOUR_TWITTER_BEARER_TOKEN"
-oauth2 = OAuth2(bearer_token=bearer_token)
+oauth2 = osometweet.OAuth2(bearer_token=bearer_token)
 ```
 
 # Initializing the `OsomeTweet` class
@@ -53,11 +53,11 @@ Before making use of `osometweet` to gather data, you must first initialize the 
 In the rest of examples, we will use `OAuth2` by default, but you can replace it with `OAuth1a`.
 
 ```python
-from osometweet import OAuth2, OsomeTweet
+import osometweet
 
 bearer_token = "YOUR_TWITTER_BEARER_TOKEN"
-oauth2 = OAuth2(bearer_token=bearer_token)
-ot = OsomeTweet(oauth2)
+oauth2 = osometweet.OAuth2(bearer_token=bearer_token)
+ot = osometweet.OsomeTweet(oauth2)
 ```
 
 Now you can use the `ot` instance to query the API.
