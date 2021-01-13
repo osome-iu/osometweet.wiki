@@ -1,6 +1,6 @@
 V2 API by default only returns limited information.
 To fetch more, you will need to specify the [`fields`](https://developer.twitter.com/en/docs/twitter-api/fields) and [`expansions`](https://developer.twitter.com/en/docs/twitter-api/expansions) parameters in the request.
-`OSoMeTweet` contains several classes to handle them.
+`osometweet` contains several classes to handle them.
 Following are several examples to show you how to work with them.
 
 # Case 1: I don't need extra fields or expansions
