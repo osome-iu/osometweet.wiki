@@ -34,7 +34,7 @@ which returns a list of 100 user objects represent the 100 most recent people wh
 100 users are returned by default, however, you can request up to 1000 users per query - simply include the parameter `max_results = 1000`. Here is an example:
 ```python
 # Call the function to get "jack"'s 1000 most recent followers
-response = ot.get_followers(user_id = '12', max_results = 1000)
+response = ot.get_followers('12', max_results = 1000)
 ```
 
 ### Pagination
