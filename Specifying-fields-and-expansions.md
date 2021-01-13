@@ -48,50 +48,58 @@ ot.user_lookup_ids('12', fields=all_fields, expansions=expansions)
 ```
 
 `fields=all_fields` and `expansions=expansion` work for all the endpoints.
+Just make sure to pass the right expansions object to the endpoint.
 
-# Case 3: I need to sepcify exactly what I need
+# Case 3: I need to specify exactly what I need
 
-`OSoMeTweet` provides the flexibility to specify exactly the API should return.
+`OSoMeTweet` provides the flexibility to specify exactly what the API should return.
+
 Let us use the `tweet_lookup` an example.
 Suppose we are interested in tweet `1212092628029698048`.
 In addition to the default tweet data, we also want to know `created_at` and `public_metrics` of it.
-This can be achieved by specifying the tweet fields;.
+This can be achieved by specifying the tweet fields.
+
 Moreover, we want to know more about the author, so we need to expand `author_id`.
-Note that this way only `name`, `username`, and `id` of the author will be returned following the default setup.
-To access the `created_at` information of the author, we also need to sepcify the user fields.
+Note that by just expanding `author_id`, only `name`, `username`, and `id` of the author will be returned following the default setup.
+To access the `created_at` information of the author, we also need to specify the user fields.
 
+First, initialize and specify the tweet fields object
 ```python
-import osometweet
-
-# Initialize the OSoMeTweet object
-bearer_token = "YOUR_TWITTER_BEARER_TOKEN"
-oauth2 = osometweet.OAuth2(bearer_token=bearer_token)
-ot = osometweet.OsomeTweet(oauth2)
-
 # Initialize the fields object
 tweet_fields = osometweet.TweetFields()
 # Specify the fields you need explicitly
 tweet_fields.fields = ['public_metrics', 'created_at']
+```
 
+Then initialize and specify the user fields object
+```python
 # Initialize the user fields object
 user_fields = osometweet.UserFields()
 # Specify the fields you need explicitly
 user_fields.fields = ['created_at']
-
-# Initialize the expansion object
-expansions = osometweet.ObjectExpansions()
-# Specify the expansions you need explicitly
-expansions.expansions = ["author_id"]
-
-# make request
-ot.tweet_lookup(['1212092628029698048'], fields = tweet_fields+user_fields, expansions=expansions)
 ```
 
-# More about fields
+Let's initialize and specify the expansion object
+```python
+# Initialize the expansion object
+expansions = osometweet.UserExpansions()
+
+# Specify the expansions you need explicitly
+expansions.expansions = ["author_id"]
+```
+
+Finally, we can make the request
+
+```python
+# make request
+ot.tweet_lookup(['1212092628029698048'], fields=tweet_fields+user_fields, expansions=expansions)
+```
+
+# More on fields
 
 Twitter [supports](https://developer.twitter.com/en/docs/twitter-api/fields) fields for `user`, `tweet`, `media`, `poll`, and `place`.
 You can use `UserFields`, `TweetFields`, `MediaFields`, `PollFields`, and `PlaceFields` classes to handle them.
-They only contains the default fields if not specified otherwise.
+They only contain the default fields if not specified otherwise.
 
 You can see what optional fields are available by
 
@@ -128,8 +136,9 @@ sum_of_fields = sum([tweet_fields, user_fields])
 
 # More about expansions
 
-You can use `ObjectExpansions` to handle the expansions.
-The class includes all available expansions by default.
+Twitter [allows](https://developer.twitter.com/en/docs/twitter-api/expansions) expansions for tweet payload and tweet payload.
+You can use `UserExpansions` and `TweetExpansions` to handle them.
+They contain all available fields if not specified otherwise.
 
 You can see what expansions are available by 
 
@@ -144,4 +153,7 @@ You can specify the expansions by
 expansions.expansions = ["author_id"]
 ```
 
-Note that if you expand `author_id`, then there is no need to include it in the fields.
+There are several things worth noting:
+
+- You can only pass UserExpansions objects to user endpoints and TweetExpansions objects to tweet endpoints; the fields don't have this restriction
+- If you expand `author_id`, then there is no need to include it in the fields.
