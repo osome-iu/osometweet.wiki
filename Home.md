@@ -29,7 +29,10 @@ Here are the endpoints currently supported by `osometweet`:
 
 ### Fields & expansions
 
-See [[Specifying fields and expansions]]
+V2 API by default only returns limited information.
+To fetch more, you will need to specify the [`fields`](https://developer.twitter.com/en/docs/twitter-api/fields) and [`expansions`](https://developer.twitter.com/en/docs/twitter-api/expansions) parameters in the requests.
+`OSoMeTweet` contains several classes to handle them.
+See [[Specifying fields and expansions]] for examples of who to work with them.
 
 ### Utility Methods (`osometweet.utils`)
 
