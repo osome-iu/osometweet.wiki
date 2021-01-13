@@ -1,40 +1,55 @@
-
-
-## Specifying fields and expansions
-
 V2 API by default only returns limited information.
-To fetuch more, you will need to specify the [`fields`](https://developer.twitter.com/en/docs/twitter-api/fields) and [`expansions`](https://developer.twitter.com/en/docs/twitter-api/expansions) parameters in the request.
+To fetch more, you will need to specify the [`fields`](https://developer.twitter.com/en/docs/twitter-api/fields) and [`expansions`](https://developer.twitter.com/en/docs/twitter-api/expansions) parameters in the request.
 `OSoMeTweet` contains several classes to handle them.
 Following are several examples to show you how to work with them.
 
-### Case 1: I don't need extra fields
+# Case 1: I don't need extra fields or expansions
 
-If the default fields (see the official documents for what are included by default) are sufficient, you can just ignore the `fields` and `expansions` parameters and use `OSoMeTweet` as introduced above.
+If the default response (see the official documents for what are included by default) is sufficient, just ignore the `fields` and `expansions` parameters and use `OSoMeTweet` as introduced in other examples.
 
-### Case 2: Just give me everything
+# Case 2: Just give me everything
 
-If you need everything, just follow the example below
+If you need everything, follow the example below.
+
+First, you need to initialize the OsomeTweet object
 
 ```python
 import osometweet
 
-# Initialize the OSoMeTweet object
+# Initialize the OsomeTweet object
 bearer_token = "YOUR_TWITTER_BEARER_TOKEN"
 oauth2 = osometweet.OAuth2(bearer_token=bearer_token)
 ot = osometweet.OsomeTweet(oauth2)
+```
 
+Then create a fields object that contains all the fields
+
+```python
 # Initialize the fields object
 all_fields = osometweet.get_all_avail_fields()
+```
+
+For tweet endpoints
+```python
 # Initialize the expansion object
-expansions = osometweet.ObjectExpansions()
+expansions = osometweet.TweetExpansions()
 
 # make request
 ot.tweet_lookup('1348419350370398209', fields=all_fields, expansions=expansions)
 ```
 
+For user endpoints
+```python
+# Initialize the expansion object
+expansions = osometweet.UserExpansions()
+
+# make request
+ot.user_lookup_ids('12', fields=all_fields, expansions=expansions)
+```
+
 `fields=all_fields` and `expansions=expansion` work for all the endpoints.
 
-### Case 3: I need to sepcify exactly what I need
+# Case 3: I need to sepcify exactly what I need
 
 `OSoMeTweet` provides the flexibility to specify exactly the API should return.
 Let us use the `tweet_lookup` an example.
@@ -72,7 +87,7 @@ expansions.expansions = ["author_id"]
 ot.tweet_lookup(['1212092628029698048'], fields = tweet_fields+user_fields, expansions=expansions)
 ```
 
-### More about fields
+# More about fields
 
 Twitter [supports](https://developer.twitter.com/en/docs/twitter-api/fields) fields for `user`, `tweet`, `media`, `poll`, and `place`.
 You can use `UserFields`, `TweetFields`, `MediaFields`, `PollFields`, and `PlaceFields` classes to handle them.
@@ -111,7 +126,7 @@ sum_of_fields = tweet_fields + user_fields
 sum_of_fields = sum([tweet_fields, user_fields])
 ```
 
-#### More about expansions
+# More about expansions
 
 You can use `ObjectExpansions` to handle the expansions.
 The class includes all available expansions by default.
@@ -130,5 +145,3 @@ expansions.expansions = ["author_id"]
 ```
 
 Note that if you expand `author_id`, then there is no need to include it in the fields.
-
----
