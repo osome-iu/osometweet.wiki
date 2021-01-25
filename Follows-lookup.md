@@ -44,10 +44,10 @@ Here is an example for get 2,000 followers of @jack 's
 
 ```python
 # Call the function to get "jack"'s 1,000 most recent followers
-response = ot.get_follower('12', max_results = 1000)
+response = ot.get_followers('12', max_results = 1000)
 
 # Call the function again to get another 1,000 followers:
-response_2 = ot.get_follower('12', pagination_token=response['meta']['next_token'], max_results = 1000)
+response_2 = ot.get_followers('12', pagination_token=response['meta']['next_token'], max_results = 1000)
 ```
 
 The same technique works for `get_following()` too. For more information, see the [offical document](https://developer.twitter.com/en/docs/twitter-api/users/follows/introduction).
