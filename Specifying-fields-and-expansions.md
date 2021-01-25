@@ -30,7 +30,7 @@ Then create a fields object that contains all the fields
 all_fields = osometweet.fields.get_all_avail_fields()
 ```
 
-For tweet endpoints
+Then, for tweet endpoints
 ```python
 # Initialize the expansion object
 expansions = osometweet.TweetExpansions()
