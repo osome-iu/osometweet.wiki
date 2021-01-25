@@ -27,7 +27,7 @@ Then create a fields object that contains all the fields
 
 ```python
 # Initialize the fields object
-all_fields = osometweet.get_all_avail_fields()
+all_fields = osometweet.fields.get_all_avail_fields()
 ```
 
 For tweet endpoints
