@@ -1,17 +1,18 @@
-V2 API by default only returns limited information.
+V2 API only returns limited information by default.
 To fetch more, you will need to specify the [`fields`](https://developer.twitter.com/en/docs/twitter-api/fields) and [`expansions`](https://developer.twitter.com/en/docs/twitter-api/expansions) parameters in the request.
-`osometweet` contains several classes to handle them.
-Following are several examples to show you how to work with them.
+`osometweet` contains corresponding classes to handle them.
+Following are some examples to show you how to this works.
 
 # Case 1: I don't need extra fields or expansions
 
-If the default response (see the official documents for what are included by default) is sufficient, just ignore the `fields` and `expansions` parameters and use `OSoMeTweet` as introduced in other examples.
+If the default response is sufficient, just ignore the `fields` and `expansions` parameters and use `OSoMeTweet` as introduced in other examples.
+You can find what's returned by default in the official documents.
 
 # Case 2: Just give me everything
 
 If you need everything, follow the example below.
 
-First, you need to initialize the OsomeTweet object
+First, you need to initialize the OsomeTweet object like before
 
 ```python
 import osometweet
@@ -48,13 +49,14 @@ ot.user_lookup_ids('12', fields=all_fields, expansions=expansions)
 ```
 
 `fields=all_fields` and `expansions=expansion` work for all the endpoints.
-Just make sure to pass the right expansions object to the endpoint.
+Twitter's API usually doesn't complain about wrong fields passed.
+But expansions have be to correctly set.
 
 # Case 3: I need to specify exactly what I need
 
 `OSoMeTweet` provides the flexibility to specify exactly what the API should return.
 
-Let us use the `tweet_lookup` an example.
+Let us use the `tweet_lookup` endpoint as an example.
 Suppose we are interested in tweet `1212092628029698048`.
 In addition to the default tweet data, we also want to know `created_at` and `public_metrics` of it.
 This can be achieved by specifying the tweet fields.
@@ -98,7 +100,7 @@ ot.tweet_lookup(['1212092628029698048'], fields=tweet_fields+user_fields, expans
 # More on fields
 
 Twitter [supports](https://developer.twitter.com/en/docs/twitter-api/fields) fields for `user`, `tweet`, `media`, `poll`, and `place`.
-You can use `UserFields`, `TweetFields`, `MediaFields`, `PollFields`, and `PlaceFields` classes to handle them.
+You can use `UserFields`, `TweetFields`, `MediaFields`, `PollFields`, and `PlaceFields` classes to handle them, respectively.
 They only contain the default fields if not specified otherwise.
 
 You can see what optional fields are available by
@@ -143,7 +145,9 @@ They contain all available fields if not specified otherwise.
 You can see what expansions are available by 
 
 ```python
-expansions = osometweet.ObjectExpansions()
+expansions = osometweet.UserExpansions()
+# OR
+# expansions = osometweet.TweetExpansions()
 print(expansions.avail_expansions)
 ```
 
@@ -156,4 +160,4 @@ expansions.expansions = ["author_id"]
 There are several things worth noting:
 
 - You can only pass UserExpansions objects to user endpoints and TweetExpansions objects to tweet endpoints; the fields don't have this restriction
-- If you expand `author_id`, then there is no need to include it in the fields.
+- If you expand `author_id`, then there is no need to include it in the fields
