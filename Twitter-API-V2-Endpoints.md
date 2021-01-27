@@ -9,8 +9,8 @@ Please update the below as new endpoints are released.
 - [ ] Return Tweets from the last 7 days that match a search query: `/2/tweets/search/recent`
 
 ### Timelines
-- [ ] Return most recent Tweets **composed by** a specified user ID: `/2/users/:id/tweets`
-- [ ] Returns most recent Tweets **mentioning** a specified user ID: `/2/users/:id/mentions`
+- [x] Return most recent Tweets **composed by** a specified user ID: `/2/users/:id/tweets`
+- [x] Returns most recent Tweets **mentioning** a specified user ID: `/2/users/:id/mentions`
 
 ### Filtered Stream
 - [ ] Add or delete rules from your stream: `/2/tweets/search/stream/rules`
@@ -29,9 +29,9 @@ Please update the below as new endpoints are released.
     * No reason to support this endpoint
 
 ### Follows Lookup
-- [ ] Lookup **who a user is following** with their user ID: `/2/users/:id/following`
-- [ ] Lookup **the followers** of a user with their user ID: `/2/users/:id/followers`
+- [x] Lookup **who a user is following** with their user ID: `/2/users/:id/following`
+- [x] Lookup **the followers** of a user with their user ID: `/2/users/:id/followers`
 
 ### Tweet Features
 * Hide Replies `/2/tweets/:id/hidden`
-    * Doesn't seem like we would need this, but I will include this to be comprehensive
+    * Doesn't seem like we would need this, but I will include it to be comprehensive
