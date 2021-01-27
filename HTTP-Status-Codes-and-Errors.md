@@ -14,4 +14,4 @@ I include here only the HTTP errors for simplicity. Furt
 |500 | Internal Server Error|X|
 |503 | Service Unavailable|X|
 
-* **Note on Time Dependent Errors** : Time dependent HTTP errors are errors which can be fixed by simply waiting. For example: If you get a 429, you can wait 15 minutes and this error will go away (in some cases the wait period may be different). Furthermore, 500 and 503 errors are both issues on Twitter's end. As a result, a programmer should keep these types of errors in mind while writing a script so that they given Twitter a chance to provide the data that they need (instead of jumping to the next user for their data).
+* **Note on Time Dependent Errors** : Time dependent HTTP errors are errors which can be fixed by simply waiting. For example: If you get a 429, you can wait 15 minutes and this error will go away (in some cases the wait period may be different). Furthermore, 500 and 503 errors are both issues on Twitter's end. As a result, a programmer should keep these types of errors in mind while writing a script so that they give Twitter a chance to provide the data that they need (instead of jumping to the next user for their data).
