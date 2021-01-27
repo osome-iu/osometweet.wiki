@@ -182,9 +182,11 @@ They contain all available fields if not specified otherwise.
 You can see what expansions are available by 
 
 ```python
-expansions = osometweet.UserExpansions()
+import osometweet.expansions as o_expansions
+
+expansions = o_expansions.UserExpansions()
 # OR
-# expansions = osometweet.TweetExpansions()
+# expansions = o_expansions.TweetExpansions()
 print(expansions.avail_expansions)
 ```
 
