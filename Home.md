@@ -1,11 +1,15 @@
 # Introduction
 
-The OSoMeTweet project intends to provide a set of tools to help researchers work with the V2 API of Twitter.
-The Wiki provides detailed instructions about the tools and will work as an unofficial archive of knowledge people gather through the process.
+The OSoMeTweet project intends to provide a set of tools to help researchers work with Twitter's V2 API.
+The Wiki provides detailed instructions about the tools and will also work as an unofficial archive of knowledge gathered by people throughout the process.
 
 # `osometweet` package examples
 
+### Install
 For instructions like how to install the package, see the [README.md](https://github.com/osome-iu/osometweet).
+
+### Scripts
+Functional scripts which use the `osometweet` package can be downloaded from the [`examples/`](https://github.com/osome-iu/osometweet/tree/documentation/examples) folder. 
 
 ### Authentication
 
@@ -14,35 +18,35 @@ See page [[Authentication]] for instructions on how to create an authentication 
 
 ### Tweet endpoints
 
-Tweet endpoints allow fetching tweets from the API.
+Tweet endpoints allow you to download tweets using the API.
 Here are the endpoints currently supported by `osometweet`:
 
-- [[Tweet lookup]]
-- [[Timelines (User Tweets and Mentions)]] 
+- [[Tweet lookup]] - Gather data on specific tweets.
+- [[Timelines (User Tweets and Mentions)]] - Gather tweets sent by a specific user or mentioning a specific user.
 
 ### User endpoints
 
-User endpoints allow fetching user information from the API.
+User endpoints allow you to download user information using the API.
 Here are the endpoints currently supported by `osometweet`:
 
-- [[User lookup]]
-- [[Follows lookup (Followers and Following)]]
+- [[User lookup]] - Gather account data about specific users (using their `user_id` or `username`).
+- [[Follows lookup (Followers and Following)]] - Download all users that a specific user follows (following), or is followed by (followers).
 
 ### Fields & expansions
 
-V2 API by default only returns limited information.
+V2 API, by default, only returns limited information.
 To fetch more, you will need to specify the [`fields`](https://developer.twitter.com/en/docs/twitter-api/fields) and [`expansions`](https://developer.twitter.com/en/docs/twitter-api/expansions) parameters in the requests.
 `OSoMeTweet` contains several classes to handle them.
-See [[Specifying fields and expansions]] for examples of who to work with them.
+See [[Specifying fields and expansions]] for examples of how to work with them.
 
 ### Utility Methods (`osometweet.utils`)
 
 `osometweet` offers some utility functions to make your life easier, see [[Utility functions]] for details.
 
 
-# Official documentations
+# Official Twitter Documentation
 
-- [[Twitter API v2 Sample Code]]
+- [[Twitter API v2 Sample Code]] - This is code written by some Twitter folks and does not use `osometweet`.
 - [[HTTP Status Codes and Errors]]
-- [[Twitter API V2 Endpoints]]
+- [[Twitter API V2 Endpoints]] - A list of Twitter's available endpoints, noting which are currently supported by `osometweet`.
 - [[Available Fields and Expansions]]
