@@ -26,7 +26,7 @@ User endpoints allow fetching user information from the API.
 Here are the endpoints currently supported by `osometweet`:
 
 - [[User lookup]]
-- [[Follows lookup]]
+- [[Follows lookup (Followers and Following)]]
 
 ### Fields & expansions
 
