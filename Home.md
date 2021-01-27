@@ -18,6 +18,7 @@ Tweet endpoints allow fetching tweets from the API.
 Here are the endpoints currently supported by `osometweet`:
 
 - [[Tweet lookup]]
+- [[Timelines (User Tweets and Mentions)]] 
 
 ### User endpoints
 
