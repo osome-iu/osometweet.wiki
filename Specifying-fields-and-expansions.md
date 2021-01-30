@@ -40,7 +40,7 @@ You can also retrieve all elements from specific object fields. The available ob
 - `PlaceFields`
 - `PollFields`
 
-These can be used in a similar fashion as the above `o_fields.get_all_avail_fields()` method.
+Now you can
 
 ```python
 import osometweet
