@@ -16,8 +16,6 @@ First, you need to initialize the OsomeTweet object like before
 
 ```python
 import osometweet
-import osometweet.fields as o_fields
-import osometweet.expansions as o_expansions
 
 # Initialize the OsomeTweet object
 bearer_token = "YOUR_TWITTER_BEARER_TOKEN"
@@ -25,34 +23,14 @@ oauth2 = osometweet.OAuth2(bearer_token=bearer_token)
 ot = osometweet.OsomeTweet(oauth2)
 ```
 
-Then create a fields object that contains all the fields
-
+Then, just
 ```python
-# Initialize the fields object
-all_fields = o_fields.get_all_avail_fields()
-```
-
-Then, for tweet endpoints
-```python
-# Initialize the expansion object
-expansions = o_expansions.TweetExpansions()
-
 # make request
-ot.tweet_lookup('1348419350370398209', fields=all_fields, expansions=expansions)
+ot.tweet_lookup('1348419350370398209', everything=True)
 ```
 
-For user endpoints
-```python
-# Initialize the expansion object
-expansions = o_expansions.UserExpansions()
+`everything=True` works for every endpoint.
 
-# make request
-ot.user_lookup_ids('12', fields=all_fields, expansions=expansions)
-```
-
-`fields=all_fields` and `expansions=expansion` work for all the endpoints.
-Twitter's API usually doesn't complain about wrong fields passed.
-But expansions have be to correctly set.
 
 ### Get all from a specific field
 You can also retrieve all elements from specific object fields. The available object fields are:
