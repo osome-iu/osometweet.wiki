@@ -151,6 +151,11 @@ which will create the below (`print(sum_of_fields)` to see) which can be passed 
 ```python
 {'tweet.fields': 'created_at,public_metrics', 'user.fields': 'created_at'}
 ```
+
+> NOTE:
+> * For user endpoints, only tweet fields and user fields are supported; passing other fields such as media fields will cause an error
+> * Tweet endpoints accept all fields 
+
 # More about expansions
 
 Twitter [allows](https://developer.twitter.com/en/docs/twitter-api/expansions) expansions for tweet payload and tweet payload.
@@ -174,7 +179,6 @@ You can specify the expansions by
 expansions.expansions = ["author_id"]
 ```
 
-There are several things worth noting:
-
-- You can only pass UserExpansions objects to user endpoints and TweetExpansions objects to tweet endpoints; the fields don't have this restriction
-- If you expand `author_id`, then there is no need to include it in the fields
+> Note
+> * You can only pass UserExpansions objects to user endpoints and TweetExpansions objects to tweet endpoints; the fields don't have this restriction
+> * If you expand `author_id`, then there is no need to include it in the fields
