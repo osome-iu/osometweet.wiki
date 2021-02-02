@@ -3,7 +3,17 @@ Twitter's V2 API has different "product tracks" which allow different levels of 
 > The below information is taken from a [_Twitter Community_ forum post](https://twittercommunity.com/t/introducing-the-new-academic-research-product-track/148632) by Suhem Parack (Twitter, Developer Relations).
 
 ### 1. Free access to the complete archive of historical public Tweets
-When using the full-archive search endpoint, you can specify the dates for historical Tweets using the `start_time` and `end_time` parameters. (More details on how to use the full-archive search endpoint below)
+When using the **full-archive search endpoint**, you can specify the dates for historical Tweets using the `start_time` and `end_time` parameters. 
+* [Check out the endpoint's API reference](https://developer.twitter.com/en/docs/twitter-api/tweets/search/api-reference/get-tweets-search-all)
+
+Limits:
+* 300 requests per 15-minute window (app auth)
+* 1 request per second (app auth)
+* Up to 500 tweets per query (set with the `max_results` parameter - default = 10)
+
+Twitter's Guides:
+* [How to build a search query](https://developer.twitter.com/en/docs/twitter-api/tweets/search/integrate/build-a-query)
+* [How to use pagination](https://developer.twitter.com/en/docs/twitter-api/tweets/search/integrate/paginate)
 
 ### 2. Significantly higher monthly Tweet cap - 10M tweets
 Note: this Tweet cap currently applies to the following endpoints:
