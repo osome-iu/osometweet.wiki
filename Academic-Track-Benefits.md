@@ -1,19 +1,19 @@
 Twitter's V2 API has different "product tracks" which allow different levels of access. The new "Academic Research" product track allows researchers an increased level of access to data in a number of areas.
 
-> The below information is taken from a [_Twitter Community_ forum post](https://twittercommunity.com/t/introducing-the-new-academic-research-product-track/148632) by Suhen Parack (Twitter, Developer Relations).
+> The below information is taken from a [_Twitter Community_ forum post](https://twittercommunity.com/t/introducing-the-new-academic-research-product-track/148632) by Suhem Parack (Twitter, Developer Relations).
 
 ### 1. Free access to the complete archive of historical public Tweets
 When using the full-archive search endpoint, you can specify the dates for historical Tweets using the `start_time` and `end_time` parameters. (More details on how to use the full-archive search endpoint below)
 
 ### 2. Significantly higher monthly Tweet cap - 10M tweets
 Note: this Tweet cap currently applies to the following endpoints:
-* Recent search 41
-* Filtered stream 8
-* Full-archive search 41
-* User Tweet and mentions timelines 2
+* Recent search
+* Filtered stream
+* Full-archive search
+* User Tweet and mentions timelines
 
 ### 3. Enhanced filtering capabilities across Twitter API v2
-There are certain operators that are only available in the Academic Research product track, as they are intended to help researchers return more precise data. These operators include:
+There are certain filtering operators that are only available in the Academic Research product track, as they are intended to help researchers return more precise data. These operators include:
 * `$` (aka cashtag)
 * `bio`
 * `bio_name`
