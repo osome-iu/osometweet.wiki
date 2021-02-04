@@ -51,3 +51,4 @@ See [[Specifying fields and expansions]] for examples of how to work with them.
 - [[Twitter API V2 Endpoints]] - A list of Twitter's available endpoints, noting which are currently supported by `osometweet`.
 - [[Available Fields and Expansions]]
 - [[Academic Track Details]]
+- [[Historical Tweets w/ Full-archive Search]]
