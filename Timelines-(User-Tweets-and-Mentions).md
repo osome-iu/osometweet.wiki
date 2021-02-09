@@ -1,6 +1,6 @@
-Using the user [timelines endpoints](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference), you can download the most recent tweets [**composed**](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-tweets) by or [**mentioning**](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-mentions) a specific tweet ID.
+Using the user [timelines endpoints](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference), you can download the most recent tweets [**composed**](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-tweets) by or [**mentioning**](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-mentions) a specific user ID.
 
-### Pull tweets _composed_ by a specific `tweet_id` (Tweet Timeline - `get_tweet_timeline()`)
+### Pull tweets _composed_ by a specific `user_id` (Tweet Timeline - `get_tweet_timeline()`)
 ```python
 import osometweet
 
@@ -14,7 +14,7 @@ ot = osometweet.OsomeTweet(oauth2)
 response = ot.get_tweet_timeline('12')
 ```
 
-### Pull tweets _mentioning_ a specific `tweet_id` (Mentions Timeline - `get_mentions_timeline()`)
+### Pull tweets _mentioning_ a specific `user_id` (Mentions Timeline - `get_mentions_timeline()`)
 ```python
 import osometweet
 
