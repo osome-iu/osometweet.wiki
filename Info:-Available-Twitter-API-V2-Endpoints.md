@@ -29,9 +29,11 @@ Please update the below as new endpoints are released.
 * Retrieve a single user with a usernames: `/2/users/by/username/:username`
     * No reason to support this endpoint
 
-### Follows Lookup
+### Follows Endpoint
 - [x] Lookup **who a user is following** with their user ID: `/2/users/:id/following`
 - [x] Lookup **the followers** of a user with their user ID: `/2/users/:id/followers`
+- [ ] Allows a user ID to **follow** another user: `/2/users/:source_user_id/following` (POST)
+- [ ] Allows a user ID to **unfollow** another user: `2/users/:source_user_id/following/:target_user_id` (DELETE)
 
 ### Tweet Features
 * Hide Replies `/2/tweets/:id/hidden`
