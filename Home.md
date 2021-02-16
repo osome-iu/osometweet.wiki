@@ -29,7 +29,7 @@ Here are the endpoints currently supported by `osometweet`:
 User endpoints allow you to download user information using the API.
 Here are the endpoints currently supported by `osometweet`:
 
-- [[User lookup]] - Gather account data about specific users (using their `user_id` or `username`).
+- [[Method: User lookup]] - Gather account data about specific users (using their `user_id` or `username`).
 - [[Follows lookup (Followers and Following)]] - Download all users that a specific user follows (following), or is followed by (followers).
 
 ### Fields & expansions
