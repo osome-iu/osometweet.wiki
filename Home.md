@@ -50,8 +50,8 @@ See [[Specifying fields and expansions]] for examples of how to work with them.
 
 # Official Twitter Documentation
 
-- [[Twitter API v2 Sample Code]] - This is code written by some Twitter folks and does not use `osometweet`.
-- [[HTTP Status Codes and Errors]]
-- [[Twitter API V2 Endpoints]] - A list of Twitter's available endpoints, noting which are currently supported by `osometweet`.
-- [[Available Fields and Expansions]]
-- [[Academic Track Details]]
+- [[Info: Twitter API v2 Sample Code]] - This is code written by some Twitter folks and does not use `osometweet`.
+- [[Info: HTTP Status Codes and Errors]]
+- [[Info: Twitter API V2 Endpoints]] - A list of Twitter's available endpoints, noting which are currently supported by `osometweet`.
+- [[Info: Available Fields and Expansions]]
+- [[Info: Academic Track Details]]
