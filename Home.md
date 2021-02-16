@@ -16,6 +16,10 @@ Functional scripts which use the `osometweet` package can be downloaded from the
 Before you can gather any data from Twitter, you must create an authentication object.
 See page [[Authentication]] for instructions on how to create an authentication object and use it to initialize the `OsomeTweet` class.
 
+### Search Endpoints
+
+- [[Search Endpoints]] - Access the **recent search** endpoint or the **full archive search** endpoint
+
 ### Tweet endpoints
 
 Tweet endpoints allow you to download tweets using the API.
@@ -51,4 +55,3 @@ See [[Specifying fields and expansions]] for examples of how to work with them.
 - [[Twitter API V2 Endpoints]] - A list of Twitter's available endpoints, noting which are currently supported by `osometweet`.
 - [[Available Fields and Expansions]]
 - [[Academic Track Details]]
-- [[Historical Tweets w/ Full-archive Search]]
