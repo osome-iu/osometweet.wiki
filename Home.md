@@ -18,7 +18,7 @@ See page [[Authentication]] for instructions on how to create an authentication 
 
 ### Search Endpoints
 
-- [[Search Endpoints]] - Access the **recent search** endpoint or the **full archive search** endpoint
+- [[Method: Search]] - Access the **recent search** endpoint or the **full archive search** endpoint
 
 ### Tweet endpoints
 
