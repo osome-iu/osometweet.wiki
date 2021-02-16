@@ -1,1 +1,0 @@
-Check out this [how to](https://dev.to/twitterdev/getting-historical-tweets-using-the-full-archive-search-endpoint-1agp) shared by Twitter.
