@@ -14,7 +14,7 @@ Functional scripts which use the `osometweet` package can be downloaded from the
 ### Authentication
 
 Before you can gather any data from Twitter, you must create an authentication object.
-See page [[Authentication]] for instructions on how to create an authentication object and use it to initialize the `OsomeTweet` class.
+See page [[Method: Authentication]] for instructions on how to create an authentication object and use it to initialize the `OsomeTweet` class.
 
 ### Search Endpoints
 
@@ -41,11 +41,11 @@ Here are the endpoints currently supported by `osometweet`:
 V2 API, by default, only returns limited information.
 To fetch more, you will need to specify the [`fields`](https://developer.twitter.com/en/docs/twitter-api/fields) and [`expansions`](https://developer.twitter.com/en/docs/twitter-api/expansions) parameters in the requests.
 `OSoMeTweet` contains several classes to handle them.
-See [[Specifying fields and expansions]] for examples of how to work with them.
+See [[Method: Specifying fields and expansions]] for examples of how to work with them.
 
 ### Utility Methods (`osometweet.utils`)
 
-`osometweet` offers some utility functions to make your life easier, see [[Utility functions]] for details.
+`osometweet` offers some utility functions to make your life easier, see [[Method: Utility functions]] for details.
 
 
 # Official Twitter Documentation
@@ -55,3 +55,4 @@ See [[Specifying fields and expansions]] for examples of how to work with them.
 - [[Info: Available Twitter API V2 Endpoints]] - A list of Twitter's available endpoints, noting which are currently supported by `osometweet`.
 - [[Info: Available Fields and Expansions]]
 - [[Info: Academic Track Details]]
+- [[Info: Academic Track Benefits]]
