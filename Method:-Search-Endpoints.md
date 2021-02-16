@@ -68,7 +68,7 @@ print(response)
 
 ### Getting the full data object.
 
-There is a lot of data missing from the above response object. However, this method follows the same structure as all of the other `osometweet` methods, allowing a user to pass the boolean `True` to the `everything` parameter and automatically download all available tweet/user fields and expansions. Or, you can pass explicit data object fields and expansion objects. See [[Specifying-fields-and-expansions]] for a more detailed walk-through of how this works, however, here is a quick example of the `everything` option.
+There is a lot of data missing from the above response object. However, this method follows the same structure as all of the other `osometweet` methods, allowing a user to pass the boolean `True` to the `everything` parameter and automatically download all available tweet/user fields and expansions. Or, you can pass explicit data object fields and expansion objects. See [[Method: Specifying-fields-and-expansions]] for a more detailed walk-through of how this works, however, here is a quick example of the `everything` option.
 
 ```python
 import osometweet
