@@ -66,7 +66,7 @@ response = ot.search(
 print(response)
 ```
 
-### Getting the full data object.
+### Getting the full data object
 
 There is a lot of data missing from the above response object. However, this method follows the same structure as all of the other `osometweet` methods, allowing a user to pass the boolean `True` to the `everything` parameter and automatically download all available tweet/user fields and expansions. Or, you can pass explicit data object fields and expansion objects. See [[Method: Specifying-fields-and-expansions]] for a more detailed walk-through of how this works, however, here is a quick example of the `everything` option.
 
@@ -88,3 +88,38 @@ response = ot.search(
 print(response)
 ```
 
+### Pagination
+
+If you have a query that will return more tweets than Twitter can return in one query, you can utilize the `next_token` returned in the meta-data of the response. For example, after one query, retrieve the 'next_token' parameter and pass it to a subsequent query.
+
+First, make the original query.
+Query all tweets including "trump" since 2018.
+```python
+# Make sure to authorize as shown above.
+
+# This is how you can create a date object that works with Twitter's query system
+start_date = datetime.datetime(2018,1,1).astimezone()
+start_date = start_date.isoformat()
+end_date = datetime.datetime.now().astimezone()
+end_date = end_date.isoformat()
+
+# Make first query
+response = ot.search(
+        query = "trump",
+        start_time = start_date,
+        end_time = end_date,
+        full_archive_search = True
+)
+```
+Since we searched for all tweets that were sent by @jack since the beginning of 2018, there are many more than 10 tweets returned in that query. We can keep track of where we left off in that request by grabbing the `next_token` from the `response` object and passing it to your next query.
+
+```python
+next_token = response["meta"]["next_token"]
+response_2 = ot.search(
+        query = "trump",
+        start_time = start_date,
+        end_time = end_date,
+        next_token = next_token,   #<~~~~ This will tell twitter to get ten more tweets from this point.
+        full_archive_search = True
+)
+```
