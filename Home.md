@@ -22,7 +22,7 @@ Tweet endpoints allow you to download tweets using the API.
 Here are the endpoints currently supported by `osometweet`:
 
 - [[Method: Tweet lookup]] - Gather data on specific tweets.
-- [[Timelines (User Tweets and Mentions)]] - Gather tweets sent by a specific user or mentioning a specific user.
+- [[Method: Timelines]] - Gather tweets sent by a specific user or mentioning a specific user.
 
 ### User endpoints
 
