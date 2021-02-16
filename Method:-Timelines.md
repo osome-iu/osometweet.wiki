@@ -54,7 +54,7 @@ response_2 = ot.get_tweet_timeline('12', pagination_token=response['meta']['next
 > Note: The same approach can be utilized for the `get_metions_timeline()` method
 
 ### Fields and Expansions
-Including **expansions** and **fields** works exactly the same as other methods. See the [[Specifying fields and expansions]] page for details.
+Including **expansions** and **fields** works exactly the same as other methods. See the [[Method: Specifying fields and expansions]] page for details.
 
 ### Optional Paramters
 To understand the optional paramters, please utilize Twitter's documentation (linked to at the top of this page) or reference the docstring of each method by calling `help(ot.get_tweet_timeline())` and/or `help(ot.get_mentions_timeline())` or pressing `Shift` + `Tab` while the method within a Jupyter Notebook.
