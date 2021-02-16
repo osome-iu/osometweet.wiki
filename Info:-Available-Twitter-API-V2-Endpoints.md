@@ -5,8 +5,9 @@ Please update the below as new endpoints are released.
 * Retrieve a single Tweet with an ID: `/2/tweets/:id`
     * No reason to support this endpoint
 
-### Recent Search
-- [ ] Return Tweets from the last 7 days that match a search query: `/2/tweets/search/recent`
+### Search
+- [x] Recent Search: Return Tweets from the last 7 days that match a search query: `/2/tweets/search/recent`
+- [x] Full Archive Search: Return Tweets from any period of time match a search query: `/2/tweets/search/all`
 
 ### Timelines
 - [x] Return most recent Tweets **composed by** a specified user ID: `/2/users/:id/tweets`
