@@ -48,7 +48,7 @@ See [[Method: Specifying fields and expansions]] for examples of how to work wit
 `osometweet` offers some utility functions to make your life easier, see [[Method: Utility functions]] for details.
 
 
-# Official Twitter Documentation
+## Official Twitter Documentation
 
 - [[Info: Twitter API v2 Sample Code]] - This is code written by some Twitter folks and does not use `osometweet`.
 - [[Info: HTTP Status Codes and Errors]]
