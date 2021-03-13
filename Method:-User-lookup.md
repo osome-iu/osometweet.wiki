@@ -43,3 +43,10 @@ response = ot.user_lookup_usernames(usernames2find)
 print(response["data"])
 ```
 which returns the same results as before.
+---
+### Fields & expansions
+
+V2 API, by default, only returns limited information.
+To fetch more, you will need to specify the [`fields`](https://developer.twitter.com/en/docs/twitter-api/fields) and [`expansions`](https://developer.twitter.com/en/docs/twitter-api/expansions) parameters in the requests.
+`OSoMeTweet` contains several classes to handle them.
+See [[Method: Specifying fields and expansions]] for examples of how to work with them.
