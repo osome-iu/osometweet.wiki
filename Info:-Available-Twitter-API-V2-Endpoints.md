@@ -1,5 +1,9 @@
 Please update the below as new endpoints are released.
 
+> **Note**: Twitter has been releasing new endpoints on a rolling basis. As a result, the below list may not include all of _Twitter's_ endpoints, however, all methods available within the `osometweet` packages are checked off.
+
+* [Twitter reference for a complete list of new endpoints](https://developer.twitter.com/en/docs/twitter-api/early-access)
+
 ### Tweet Look Up
 - [X] Retrieve multiple Tweets with a list of IDs:  `/2/tweets`
 * Retrieve a single Tweet with an ID: `/2/tweets/:id`
