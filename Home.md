@@ -6,10 +6,7 @@ The Wiki provides detailed instructions about the tools and will also work as an
 # `osometweet` package examples
 
 ### Install
-For instructions like how to install the package, see the [README.md](https://github.com/osome-iu/osometweet).
-
-### Scripts
-Functional scripts which use the `osometweet` package can be downloaded from the [`examples/`](https://github.com/osome-iu/osometweet/tree/documentation/examples) folder. 
+See the [README.md](https://github.com/osome-iu/osometweet) page to learn how to install the `osometweet` package.
 
 ### Authentication
 
@@ -47,6 +44,8 @@ See [[Method: Specifying fields and expansions]] for examples of how to work wit
 
 `osometweet` offers some utility functions to make your life easier, see [[Method: Utility functions]] for details.
 
+### Scripts
+Functional scripts which use the `osometweet` package can be downloaded from the [`examples/`](https://github.com/osome-iu/osometweet/tree/documentation/examples) folder. 
 
 ## Official Twitter Documentation
 
