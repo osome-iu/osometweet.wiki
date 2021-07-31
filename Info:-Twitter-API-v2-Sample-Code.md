@@ -1,4 +1,4 @@
-Twitter has been kind enough to illustrate the usage of different endpoints. You can find sample code on GitHub by following the link below:
+Twitter has been kind enough to illustrate the usage of different endpoints. If you're not a fan of the `osometweet` package and would like to work with these endpoints directly, you can find sample code on GitHub by following the link below:
 * [Twitter v2 GitHub Repo](https://github.com/twitterdev/Twitter-API-v2-sample-code)
 
 ### Python Code:
