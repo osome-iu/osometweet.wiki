@@ -43,6 +43,7 @@ response = ot.user_lookup_usernames(usernames2find)
 print(response["data"])
 ```
 which returns the same results as before.
+
 ---
 ### Fields & expansions
 
