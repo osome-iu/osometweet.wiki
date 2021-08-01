@@ -44,8 +44,3 @@ which returns...
 ```python
 [['user1', 'user2'], ['user3', 'user4'], ['user5', 'user6'], ['user7', 'user8'], ['user9']]
 ```
-
-#### `o_utils.ObjectFields`
-Within the `osometweet.utils` file there is a class called `ObjectFields` which contains a number of simple, yet, useful methods. Within this class there are *two types of methods:*
-1. `return_object_fields`: methods to **return** a list of the available Twitter object fields
-2. `show_object_fields`: methods to **print** a list of the available Twitter object fields as well as a link to a reference page on developer.twitter.com.
