@@ -29,7 +29,7 @@ Then, just
 ot.tweet_lookup('1348419350370398209', everything=True)
 ```
 
-`everything=True` works for every endpoint.
+`everything=True` works for all `osometweet` endpoints.
 
 
 ### Get all from a specific field
@@ -53,7 +53,7 @@ response = ot.user_lookup_ids('12', fields=all_user_fields)
 ```
 > NOTE:
 > * In the above example, `expansions` are excluded merely for simplicity's sake, these can be included as well.
-> * The same procedure can be repeated for all ObjectFields in the bullet list above.
+> * The same procedure can be repeated for all ObjectFields in the bullet list above (i.e., `TweetFields`, `MediaFields`, etc.).
 > * If you follow the above procedure, it would not include all TweetField objects in your returned data. Only the object field parameters you pass into the query will be returned in the data (and only if they are present in the data).
 
 # Case 3: I need to specify exactly what I need
@@ -61,13 +61,16 @@ response = ot.user_lookup_ids('12', fields=all_user_fields)
 `OSoMeTweet` provides the flexibility to specify exactly what the API should return.
 
 Let us use the `tweet_lookup` endpoint as an example.
-Suppose we are interested in tweet `1212092628029698048`.
-In addition to the default tweet data, we also want to know `created_at` and `public_metrics` of it.
-This can be achieved by specifying the tweet fields.
 
-Moreover, we want to know more about the author, so we need to expand `author_id`.
-Note that by just expanding `author_id`, only `name`, `username`, and `id` of the author will be returned following the default setup.
-To access the `created_at` information of the author, we also need to specify the user fields.
+Suppose we are interested in a tweet with the unique tweet ID number, `1212092628029698048`. 
+
+In addition to the default tweet data, we also want to know:
+1. When it was created (captured in the `created_at` field)
+2. How popular it was (captured in the `public_metrics` field with information like retweet counts, etc.)
+3. The author of the tweet (so we will need to _expand_ the `author_id` field)
+4. When the author created their account (so we also need to request the `created_at` field as a user field)
+
+To retrieve all of this information, we simply specify these specific tweet and user fields in our query.
 
 First, initialize and specify the tweet fields object
 ```python
@@ -75,7 +78,8 @@ import osometweet.fields as o_fields
 
 # Initialize the fields object
 tweet_fields = o_fields.TweetFields()
-# Specify the fields you need explicitly
+
+# Specify the tweet fields you need
 tweet_fields.fields = ['public_metrics', 'created_at']
 ```
 
@@ -83,7 +87,8 @@ Then initialize and specify the user fields object
 ```python
 # Initialize the user fields object
 user_fields = o_fields.UserFields()
-# Specify the fields you need explicitly
+
+# Specify the fields you need
 user_fields.fields = ['created_at']
 ```
 
@@ -94,7 +99,7 @@ import osometweet.expansions as o_expansions
 # Initialize the expansion object
 expansions = o_expansions.UserExpansions()
 
-# Specify the expansions you need explicitly
+# Specify the expansions you need
 expansions.expansions = ["author_id"]
 ```
 
@@ -102,7 +107,11 @@ Finally, we can make the request
 
 ```python
 # make request
-ot.tweet_lookup(['1212092628029698048'], fields=tweet_fields+user_fields, expansions=expansions)
+ot.tweet_lookup(
+    tids = ['1212092628029698048'],
+    fields = tweet_fields+user_fields,
+    expansions=expansions
+)
 ```
 
 # More on fields
