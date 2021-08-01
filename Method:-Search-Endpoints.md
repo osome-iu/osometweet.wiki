@@ -111,10 +111,11 @@ response = ot.search(
         full_archive_search = True
 )
 ```
-Since we searched for all tweets that were sent by @jack since the beginning of 2018, there are many more than 10 tweets returned in that query. We can keep track of where we left off in that request by grabbing the `next_token` from the `response` object and passing it to your next query.
+Since we searched for all tweets containing "trump" since the beginning of 2018, there are many more tweets than those that will be returned in one request. We can keep track of where we left off in that request by grabbing the `next_token` from the `response` object and passing it to your next query.
 
 ```python
-next_token = response["meta"]["next_token"]
+next_token = response["meta"]["next_token"]  #<~~~~ Grab the `next_token` from the response above
+
 response_2 = ot.search(
         query = "trump",
         start_time = start_date,
