@@ -4,6 +4,7 @@ If we have some tweets that we would like information on, we can utilize the `tw
 
 ```python
 import osometweet
+from osometweet.wrangle import flatten_dict
 
 # Initialize the OsomeTweet object
 bearer_token = "TWITTER_BEARER_TOKEN"
