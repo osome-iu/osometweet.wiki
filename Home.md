@@ -3,7 +3,10 @@
 The OSoMeTweet project intends to provide a set of tools to help researchers work with Twitter's V2 API.
 The Wiki provides detailed instructions about the tools and will also work as an unofficial archive of knowledge gathered by people throughout the process.
 
-# `osometweet` package examples
+In the sidebar, you should see links to pages that are prefixed with either "Info" or "Method". **_Info_** pages are simply archived knowledge that we found useful and **_Method_** pages detail how to use some portion of the `osometweet` package.
+
+## `osometweet` package overview
+Each section below describes some portion of the package (as well as the information in this Wiki) and links to more details.
 
 ### Install
 See the [README.md](https://github.com/osome-iu/osometweet) page to learn how to install the `osometweet` package.
@@ -43,6 +46,10 @@ See [[Method: Specifying fields and expansions]] for examples of how to work wit
 ### Utility Methods (`osometweet.utils`)
 
 `osometweet` offers some utility functions to make your life easier, see [[Method: Utility functions]] for details.
+
+### Wrangle Methods (`osometweet.wrangle`)
+
+`osometweet` offers some functions for data cleaning that we hope will make your life easier, see [[Method: Wrangle Functions Intro]] for an introduction.
 
 ### Scripts
 Functional scripts which use the `osometweet` package can be downloaded from the [`examples/`](https://github.com/osome-iu/osometweet/tree/documentation/examples) folder. 
