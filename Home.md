@@ -20,6 +20,12 @@ See page [[Method: Authentication]] for instructions on how to create an authent
 
 - [[Method: Search Endpoints]] - Access the **recent search** endpoint or the **full archive search** endpoint.
 
+### Streaming Endpoints
+
+Streaming endpoints allow you to collect tweets in real-time.
+
+- [[Method: Streaming]] - Collect tweets using either the **filtered stream** (tweets that match user-provided criteria) and **sampled stream** (a general 1% sample of all Twitter activity) endpoints.
+
 ### Tweet endpoints
 
 Tweet endpoints allow you to download tweets using the API.
