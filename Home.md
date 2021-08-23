@@ -55,7 +55,7 @@ See [[Method: Specifying fields and expansions]] for examples of how to work wit
 
 ### Wrangle Methods (`osometweet.wrangle`)
 
-`osometweet` offers some functions for data cleaning that we hope will make your life easier, see [[Method: Wrangle Functions Intro]] for an introduction.
+`osometweet` offers some functions for data cleaning that we hope will make your life easier. See [[Method: Wrangle Functions Intro]] for an introduction to these methods and check out [[Method: Wrangle Practical Walk through (flatten_dict)]] for a more in-depth and practical application of the `flatten_dict` method.
 
 ### Scripts
 Functional scripts which use the `osometweet` package can be downloaded from the [`examples/`](https://github.com/osome-iu/osometweet/tree/documentation/examples) folder. 
