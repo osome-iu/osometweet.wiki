@@ -277,7 +277,8 @@ def clean_list_of_dicts(data_obj, identifier, key_string):
     
     data_obj = [flatten_dict(temp) for temp in data_obj]
     _ = [obj.update({key_string:identifier}) for obj in data_obj]
-    return data_obj```
+    return data_obj
+```
 
 Now, with these functions, we can easily clean up our tweets with the following script. 
 
