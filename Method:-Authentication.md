@@ -50,7 +50,7 @@ oauth2 = osometweet.OAuth2(bearer_token=bearer_token)
 
 Before making use of `osometweet` to gather data, you must first initialize the `OsomeTweet` class. When initializing the `OsomeTweet` class, you must provide a valid OAuth object in order to access Twitter's data.
 
-In the rest of examples, we will use `OAuth2` by default, but you can replace it with `OAuth1a`.
+In the rest of the examples, we will use `OAuth2` by default, but you can replace it with `OAuth1a`.
 
 ```python
 import osometweet
@@ -61,6 +61,43 @@ ot = osometweet.OsomeTweet(oauth2)
 ```
 
 Now you can use the `ot` instance to query the API.
+
+## Rate Limit Manager
+
+**`osometweet` also handles Twitter's rate limiting errors for you by default.**
+
+> Note: The rate limit manager does not work with the streaming endpoints.
+
+If you do not want to utilize this feature, you must include `manage_rate_limits=False` during authorization. For example...
+
+```python
+import osometweet
+
+bearer_token = "YOUR_TWITTER_BEARER_TOKEN"
+oauth2 = osometweet.OAuth2(
+  bearer_token=bearer_token,
+  manage_rate_limits=False   # <~~~ include this to turn off the rate limit manager
+)
+```
+OR
+```python
+import osometweet
+
+api_key = "YOUR_TWITTER_API_KEY"
+api_key_secret = "YOUR_TWITTER_API_KEY_SECRET"
+access_token = "YOUR_TWITTER_ACCESS_TOKEN"
+access_token_secret = "YOUR_TWITTER_ACCESS_TOKEN_SECRET"
+
+oauth1a = osometweet.OAuth1a(
+  api_key=api_key,
+  api_key_secret=api_key_secret,
+  access_token=access_token,
+  access_token_secret=access_token_secret,
+  manage_rate_limits=False    # <~~~ include this to turn off the rate limit manager
+)
+```
+
+
 
 ---
 ### Fields & expansions
