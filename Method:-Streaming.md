@@ -3,6 +3,8 @@ Twitter offers two different **streaming endpoints** to gather tweets in real-ti
     * There are also filtered stream endpoints that enable you to create and manage matching rules, and apply those rules to filter a stream of real-time Tweets that will return matching public Tweets. For example, you can request all tweets which include the word "politics" or some other string.
 2. [Sampled stream](https://developer.twitter.com/en/docs/twitter-api/tweets/sampled-stream/introduction) : The sampled stream endpoint delivers a roughly 1% random sample of publicly available Tweets in real-time.
 
+> Note: The streaming endpoints cannot be used with the Rate Limit Manager tool. Thus, during authorization the `manage_rate_limits` parameter must be set to `False`. See [Adding filter rules](#adding-filter-rules) for an example.
+
 ## Contents
 - [Filtered streaming](#filtered-streaming)
   - [Adding filter rules](#adding-filter-rules)
@@ -38,7 +40,7 @@ import osometweet
 bearer_token = "YOUR_TWITTER_BEARER_TOKEN"
 oauth2 = osometweet.OAuth2(
     bearer_token=bearer_token,
-    manage_rate_limits=False
+    manage_rate_limits=False    # <~~~ Must be set to False!!
 )
 ot = osometweet.OsomeTweet(oauth2)
 
