@@ -27,12 +27,12 @@ Below is a list of the available Twitter endpoints.  What is supported by `osome
 - [x] Returns most recent Tweets **mentioning** a specified user ID: `/2/users/:id/mentions` ([reference](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/api-reference/get-users-id-mentions))
 
 ### Filtered Stream
-- [ ] Add or delete rules from your stream: `/2/tweets/search/stream/rules` ([reference](https://developer.twitter.com/en/docs/twitter-api/tweets/filtered-stream/api-reference/get-tweets-search-stream-rules))
-- [ ] Retrieve your stream's rules: `/2/tweets/search/stream/rules` ([reference](https://developer.twitter.com/en/docs/twitter-api/tweets/filtered-stream/api-reference/post-tweets-search-stream-rules))
-- [ ] Connect to the stream: `/2/tweets/search/stream` ([reference](https://developer.twitter.com/en/docs/twitter-api/tweets/filtered-stream/api-reference/get-tweets-search-stream))
+- [x] Add or delete rules from your stream: `/2/tweets/search/stream/rules` ([reference](https://developer.twitter.com/en/docs/twitter-api/tweets/filtered-stream/api-reference/get-tweets-search-stream-rules))
+- [x] Retrieve your stream's rules: `/2/tweets/search/stream/rules` ([reference](https://developer.twitter.com/en/docs/twitter-api/tweets/filtered-stream/api-reference/post-tweets-search-stream-rules))
+- [x] Connect to the stream: `/2/tweets/search/stream` ([reference](https://developer.twitter.com/en/docs/twitter-api/tweets/filtered-stream/api-reference/get-tweets-search-stream))
 
 ### Sampled Stream
-- [ ] Stream about 1% of all Tweets in real-time: `/2/tweets/sample/stream` ([reference](https://developer.twitter.com/en/docs/twitter-api/tweets/sampled-stream/api-reference/get-tweets-sample-stream))
+- [x] Stream about 1% of all Tweets in real-time: `/2/tweets/sample/stream` ([reference](https://developer.twitter.com/en/docs/twitter-api/tweets/sampled-stream/api-reference/get-tweets-sample-stream))
 
 ### Retweets
 - [ ] Get information about who has Retweeted a Tweet `/2/tweets/:id/retweeted_by` ([reference](https://developer.twitter.com/en/docs/twitter-api/tweets/retweets/api-reference/get-tweets-id-retweeted_by))
