@@ -9,7 +9,7 @@ bearer_token = "YOUR_TWITTER_BEARER_TOKEN"
 oauth2 = osometweet.OAuth2(bearer_token=bearer_token)
 ot = osometweet.OsomeTweet(oauth2)
 
-# Call the function to get "@jack"'s 10 most recent followers
+# Call the function to get "@jack"'s 10 most recent tweets
 # The endpoint only supports user id, we pass the id of @jack to the method
 response = ot.get_tweet_timeline('12')
 ```
@@ -23,7 +23,7 @@ bearer_token = "YOUR_TWITTER_BEARER_TOKEN"
 oauth2 = osometweet.OAuth2(bearer_token=bearer_token)
 ot = osometweet.OsomeTweet(oauth2)
 
-# Call the function to get "@jack"'s 10 most recent followers
+# Call the function to get "@jack"'s 10 most recent mentions
 # The endpoint only supports user id, we pass the id of @jack to the method
 response = ot.get_mentions_timeline('12')
 ```
