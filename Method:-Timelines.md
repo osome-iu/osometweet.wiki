@@ -34,7 +34,7 @@ By default, 10 tweets are returned in each query. However, you can request up to
 
 Call the function to get "jack"'s 100 most recent followers
 ```python
-response = ot.get_tweet_timeline('12', max_results = 1000)
+response = ot.get_tweet_timeline('12', max_results = 100)
 ```
 > Note: The same method applies for the `get_metions_timeline()` method
 
