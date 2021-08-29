@@ -167,7 +167,7 @@ which will create the below (`print(sum_of_fields)` to see) which can be passed 
 
 # More about expansions
 
-Twitter [allows](https://developer.twitter.com/en/docs/twitter-api/expansions) expansions for tweet payload and tweet payload.
+Twitter [allows](https://developer.twitter.com/en/docs/twitter-api/expansions) expansions for user payload and tweet payload.
 You can use `UserExpansions` and `TweetExpansions` to handle them.
 They contain all available fields if not specified otherwise.
 
