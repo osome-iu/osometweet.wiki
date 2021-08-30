@@ -97,7 +97,7 @@ Let's initialize and specify the expansion object
 import osometweet.expansions as o_expansions
 
 # Initialize the expansion object
-expansions = o_expansions.UserExpansions()
+expansions = o_expansions.TweetExpansions()
 
 # Specify the expansions you need
 expansions.expansions = ["author_id"]
